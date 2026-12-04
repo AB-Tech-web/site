@@ -23,7 +23,7 @@
         go(); addEventListener('pageshow', function (e) { if (e.persisted) go() })
       })();
   </script>
-  <link rel="stylesheet" href="shared.css?v=15">
+  <link rel="stylesheet" href="shared.css?v=16">
   <style>
     /* Mac-window feature cards (overrides shared.css) */
     .feat {
@@ -6648,7 +6648,7 @@
     })();
   </script>
   <script src="site-db.js?v=1"></script>
-  <script src="shared.js?v=18"></script>
+  <script src="shared.js?v=19"></script>
   <script>
     AB.header();
 
@@ -7964,7 +7964,7 @@
       var box = hrv.querySelector('.hrv-box'), cv = hrv.querySelector('.hrv-sh'), ctx = cv.getContext('2d'), mu = hrv.querySelector('.hrv-st'), hint = hrv.querySelector('.hrv-hint');
       /* A. song covers: fetched live from the free iTunes Search API. Paste your own image URLs in BN_CUSTOM to override (same order as SONGS). */
       var BN_CUSTOM = [];
-      var SONGS = ['Blinding Lights The Weeknd', 'Shape of You Ed Sheeran', 'Bohemian Rhapsody Queen', 'Someone Like You Adele', 'Billie Jean Michael Jackson', 'Levitating Dua Lipa', 'Hotel California Eagles', 'Rolling in the Deep Adele'];
+      var SONGS = ['Mentalité Baby Gang', 'Shape of You Ed Sheeran', 'Bohemian Rhapsody Queen', 'Someone Like You Adele', 'Billie Jean Michael Jackson', 'Levitating Dua Lipa', 'Hotel California Eagles', 'Rolling in the Deep Adele'];
       function paint(i, url) { var im = new Image(); im.onload = function () { [].forEach.call(mu.querySelectorAll('.bn-cv[data-i="' + i + '"]'), function (el) { el.style.setProperty('--u', 'url("' + url + '")'); el.classList.add('ok') }) }; im.src = url }
       SONGS.forEach(function (q, i) {
         if (BN_CUSTOM[i]) return paint(i, BN_CUSTOM[i]);
