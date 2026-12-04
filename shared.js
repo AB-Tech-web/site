@@ -169,3 +169,48 @@
   }
   if (document.body) bg(); else addEventListener('DOMContentLoaded', bg);
 })();
+(function(){function go(){
+(function () {
+  if (!matchMedia('(hover:hover) and (pointer:fine)').matches) return;
+  var st = document.createElement('style');
+  st.textContent =
+    'html.cc,html.cc *{cursor:none!important}' +
+    'html.cc input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=submit]):not([type=button]),html.cc textarea,html.cc [contenteditable=true]{cursor:text!important}' +
+    '#cc-dot,#cc-ring{position:fixed;left:0;top:0;z-index:2147483000;pointer-events:none;border-radius:50%;opacity:0;box-sizing:border-box;will-change:transform}' +
+    '#cc-dot{width:10px;height:10px;margin:-5px 0 0 -5px;background:var(--accent,#85CED1);border:1.5px solid rgba(3,28,31,.55);transition:opacity .2s,width .25s,height .25s,margin .25s}' +
+    '#cc-ring{width:46px;height:46px;margin:-23px 0 0 -23px;border:2px solid var(--accent,#85CED1);background:rgba(133,206,209,.1);box-shadow:0 0 0 1px rgba(3,28,31,.35);transition:opacity .2s,width .3s cubic-bezier(.2,.9,.25,1),height .3s cubic-bezier(.2,.9,.25,1),margin .3s cubic-bezier(.2,.9,.25,1),background .2s}' +
+    'html.cc-on #cc-dot{opacity:1}' +
+    'html.cc-link #cc-dot{opacity:0;width:0;height:0;margin:0}' +
+    'html.cc-on.cc-link #cc-ring{opacity:1}' +
+    'html.cc-down #cc-ring{width:34px;height:34px;margin:-17px 0 0 -17px;background:rgba(133,206,209,.28)}' +
+    'html.cc-hide #cc-dot,html.cc-hide #cc-ring{opacity:0!important}';
+  document.head.appendChild(st);
+  var de = document.documentElement, dot = document.createElement('div'), ring = document.createElement('div');
+  dot.id = 'cc-dot'; ring.id = 'cc-ring'; document.body.appendChild(ring); document.body.appendChild(dot);
+  de.classList.add('cc');
+  var rm = matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var LINK = 'a,button,[role="button"],summary,label[for],select,.pill,[onclick],input[type=checkbox],input[type=radio],input[type=range],input[type=submit],input[type=button],.hcard,.mbtn,.mlogo,[tabindex]:not([tabindex="-1"])';
+  var TXT = 'input:not([type=checkbox]):not([type=radio]):not([type=range]):not([type=submit]):not([type=button]),textarea,[contenteditable=true]';
+  var x = -100, y = -100, rx = -100, ry = -100, run = false;
+  function loop() {
+    run = false;
+    rx += (x - rx) * (rm ? 1 : .22); ry += (y - ry) * (rm ? 1 : .22);
+    ring.style.transform = 'translate3d(' + rx.toFixed(1) + 'px,' + ry.toFixed(1) + 'px,0)';
+    if (Math.abs(x - rx) > .1 || Math.abs(y - ry) > .1) { run = true; requestAnimationFrame(loop) }
+  }
+  addEventListener('pointermove', function (e) {
+    if (e.pointerType && e.pointerType !== 'mouse' && e.pointerType !== 'pen') return;
+    x = e.clientX; y = e.clientY;
+    dot.style.transform = 'translate3d(' + x + 'px,' + y + 'px,0)';
+    if (!de.classList.contains('cc-on')) { rx = x; ry = y; de.classList.add('cc-on') }
+    var t = e.target, el = t && t.closest ? t : null;
+    de.classList.toggle('cc-hide', !!(el && (el.tagName === 'IFRAME' || el.closest(TXT))));
+    de.classList.toggle('cc-link', !!(el && el.closest(LINK)));
+    if (!run) { run = true; requestAnimationFrame(loop) }
+  }, { passive: true });
+  addEventListener('pointerdown', function () { de.classList.add('cc-down') });
+  addEventListener('pointerup', function () { de.classList.remove('cc-down') });
+  document.addEventListener('mouseleave', function () { de.classList.remove('cc-on') });
+  document.addEventListener('mouseenter', function () { de.classList.add('cc-on') });
+  addEventListener('blur', function () { de.classList.remove('cc-on') });
+})();}if(document.body)go();else addEventListener('DOMContentLoaded',go)})();
