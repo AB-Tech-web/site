@@ -4,7 +4,7 @@
   var L; try { L = localStorage } catch (e) { L = { getItem: function () { return null }, setItem: function () { }, removeItem: function () { } } }
   function get(k, d) { try { var v = JSON.parse(L.getItem(k)); return v == null ? d : v } catch (e) { return d } }
   function set(k, v) { try { L.setItem(k, JSON.stringify(v)) } catch (e) { } }
-  var COL = { 350: '#e0182e', 262: '#7b3cf0', 222: '#1f55e0' };
+  var COL = { 350: '#85CED1', 262: '#7b3cf0', 222: '#1f55e0' };
   var AB = window.AB = {
     hue: get('ab_hue', 350),
     esc: function (s) { return String(s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c] }) },
@@ -101,7 +101,7 @@
   (function () {
     try {
       var base = new URL('./', location.href).href, I192 = new URL('icon-192.png?v=3', base).href, I512 = new URL('icon-512.png?v=3', base).href, IM = new URL('icon-maskable-512.png?v=3', base).href;
-      var man = { name: 'AB Tech', short_name: 'AB Tech', description: 'AB Tech - websites & apps', id: base, start_url: base, scope: base, display: 'standalone', orientation: 'portrait', background_color: '#080002', theme_color: '#080002',
+      var man = { name: 'AB Tech', short_name: 'AB Tech', description: 'AB Tech - websites & apps', id: base, start_url: base, scope: base, display: 'standalone', orientation: 'portrait', background_color: '#031c1f', theme_color: '#031c1f',
         icons: [{ src: I192, sizes: '192x192', type: 'image/png', purpose: 'any' }, { src: I512, sizes: '512x512', type: 'image/png', purpose: 'any' }, { src: IM, sizes: '512x512', type: 'image/png', purpose: 'maskable' }] };
       [].forEach.call(document.querySelectorAll('link[rel="manifest"]'), function (l) { l.remove() });
       var ml = document.createElement('link'); ml.rel = 'manifest'; ml.href = URL.createObjectURL(new Blob([JSON.stringify(man)], { type: 'application/manifest+json' })); document.head.appendChild(ml)
@@ -134,13 +134,13 @@
     function blob(px, py, rx, ry, col, a) { sx.save(); sx.translate(px, py); sx.scale(1, ry / rx); var g = sx.createRadialGradient(0, 0, 0, 0, 0, rx); g.addColorStop(0, 'rgba(' + col + ',' + a + ')'); g.addColorStop(1, 'rgba(' + col + ',0)'); sx.fillStyle = g; sx.beginPath(); sx.arc(0, 0, rx, 0, 6.2832); sx.fill(); sx.restore() }
     function scene() {
       var w = s.width, h = s.height;
-      sx.fillStyle = '#0a0003'; sx.fillRect(0, 0, w, h);
-      blob(w * (.3 + .1 * Math.sin(t * .6)), h * .6, w * .45, h * .5, '200,10,30', .9);
-      blob(w * (.75 + .06 * Math.cos(t * .5)), h * .35, w * .35, h * .55, '255,60,70', .7);
+      sx.fillStyle = '#031c1f'; sx.fillRect(0, 0, w, h);
+      blob(w * (.3 + .1 * Math.sin(t * .6)), h * .6, w * .45, h * .5, '58,150,156', .9);
+      blob(w * (.75 + .06 * Math.cos(t * .5)), h * .35, w * .35, h * .55, '133,206,209', .7);
       var hx = w * (.62 + .03 * Math.sin(t * .4));
-      blob(hx, h * .34, w * .1, h * .2, '255,200,205', .95);
-      blob(hx, h * .8, w * .22, h * .3, '255,90,100', .85);
-      blob(hx - w * .05, h * .4, w * .05, h * .12, '60,0,10', .7);
+      blob(hx, h * .34, w * .1, h * .2, '215,248,248', .95);
+      blob(hx, h * .8, w * .22, h * .3, '110,200,205', .85);
+      blob(hx - w * .05, h * .4, w * .05, h * .12, '3,40,44', .7);
     }
     function draw() {
       scene();
@@ -154,7 +154,7 @@
       }
       x.globalCompositeOperation = 'lighter'; x.lineWidth = 2;
       for (k = 0; k < 16; k++) {
-        x.strokeStyle = 'rgba(255,110,120,' + (.035 + .02 * Math.sin(t + k)) + ')'; x.beginPath();
+        x.strokeStyle = 'rgba(140,220,224,' + (.035 + .02 * Math.sin(t + k)) + ')'; x.beginPath();
         for (var px = 0; px <= W; px += 24) { var py = H * (k / 16) + Math.sin(px * .008 + t * 1.3 + k) * 26 + Math.sin(px * .02 - t * 2 + k * 2) * 9; px ? x.lineTo(px, py) : x.moveTo(px, py) }
         x.stroke();
       }
