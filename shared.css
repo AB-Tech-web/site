@@ -1,23 +1,23 @@
 :root {
-    --bg: #080002;
+    --bg: #031c1f;
     --text: #fff;
     --muted: rgba(255, 255, 255, .7);
     --line: rgba(255, 255, 255, .18);
     --glass: rgba(255, 255, 255, .08);
-    --accent: #ff2a3d;
+    --accent: #85CED1;
     --btn: #fff;
-    --btn-text: #16000a;
+    --btn-text: #072b2e;
     color-scheme: dark
 }
 
 @media (prefers-color-scheme: dark) {
     :root:not([data-theme="light"]) {
-        --bg: #080002
+        --bg: #031c1f
     }
 }
 
 :root[data-theme="dark"] {
-    --bg: #080002
+    --bg: #031c1f
 }
 
 * {
@@ -68,7 +68,7 @@ body {
     inset: 0;
     z-index: -1;
     pointer-events: none;
-    background: linear-gradient(90deg, rgba(8, 0, 2, .75), rgba(8, 0, 2, .25) 60%, rgba(8, 0, 2, .5))
+    background: linear-gradient(90deg, rgba(3, 28, 31, .75), rgba(3, 28, 31, .25) 60%, rgba(3, 28, 31, .5))
 }
 
 header {
@@ -246,7 +246,7 @@ select {
     padding: 14px 16px;
     border-radius: 12px;
     border: 1px solid var(--line);
-    background: rgba(8, 0, 2, .55);
+    background: rgba(3, 28, 31, .55);
     color: var(--text);
     font: inherit;
     font-size: 15px
@@ -297,7 +297,7 @@ th {
 }
 
 .msg {
-    color: #ffb4bb;
+    color: #c9f1f2;
     font-size: 14px;
     min-height: 20px
 }
@@ -364,12 +364,12 @@ th {
 }
 
 .dark {
-    background: linear-gradient(rgba(8, 0, 2, .6), rgba(8, 0, 2, .92))
+    background: linear-gradient(rgba(3, 28, 31, .6), rgba(3, 28, 31, .92))
 }
 
 .light {
     background: #fff;
-    color: #14000a
+    color: #062a2d
 }
 
 .light .wrap {
@@ -383,7 +383,7 @@ th {
     letter-spacing: -2px;
     font-weight: 500;
     max-width: 16ch;
-    color: #14000a
+    color: #062a2d
 }
 
 .eyebrow {
@@ -395,7 +395,7 @@ th {
 }
 
 .light .lead {
-    color: #5b4650;
+    color: #4a6568;
     max-width: 580px;
     font-size: 17px;
     line-height: 1.7
@@ -409,8 +409,8 @@ th {
 }
 
 .fc {
-    background: #faf6f7;
-    border: 1px solid #efe3e6;
+    background: #f3fafa;
+    border: 1px solid #dcefef;
     border-radius: 20px;
     padding: 30px;
     transition: translate .3s, box-shadow .3s
@@ -420,7 +420,7 @@ th {
     width: 48px;
     height: 48px;
     border-radius: 14px;
-    background: #14000a;
+    background: #062a2d;
     display: grid;
     place-items: center;
     margin-bottom: 22px
@@ -444,13 +444,13 @@ th {
     font-size: 20px;
     font-weight: 600;
     margin-bottom: 10px;
-    color: #14000a
+    color: #062a2d
 }
 
 .fc p {
     font-size: 14.5px;
     line-height: 1.65;
-    color: #5b4650
+    color: #4a6568
 }
 
 .also {
@@ -461,11 +461,11 @@ th {
 }
 
 .also span {
-    border: 1px solid #e6d6da;
+    border: 1px solid #d2e6e7;
     border-radius: 999px;
     padding: 9px 16px;
     font-size: 13.5px;
-    color: #14000a;
+    color: #062a2d;
     background: #fff
 }
 
@@ -513,7 +513,7 @@ header::before {
     pointer-events: none;
     opacity: 0;
     transition: opacity .35s;
-    background: rgba(8, 0, 2, .5);
+    background: rgba(3, 28, 31, .5);
     -webkit-backdrop-filter: blur(22px) saturate(160%);
     backdrop-filter: blur(22px) saturate(160%);
     border-bottom: 1px solid rgba(255, 255, 255, .12)
@@ -831,13 +831,13 @@ nav a:focus-visible {
         cursor: pointer;
         -webkit-tap-highlight-color: transparent;
         background: #fff;
-        border: 1px solid rgba(20, 0, 10, .1);
+        border: 1px solid rgba(6, 42, 45, .1);
         box-shadow: 0 6px 20px -4px rgba(0, 0, 0, .45);
         transition: transform .35s cubic-bezier(.34, 1.56, .64, 1)
     }
 
     .mbtn svg {
-        stroke: #14000a
+        stroke: #062a2d
     }
 
     .mbtn:active {
@@ -849,7 +849,7 @@ nav a:focus-visible {
         position: fixed;
         inset: 0;
         z-index: 30;
-        background: rgba(8, 0, 2, .5);
+        background: rgba(3, 28, 31, .5);
         opacity: 0;
         pointer-events: none;
         transition: opacity .45s ease
@@ -871,7 +871,7 @@ nav a:focus-visible {
         width: min(86vw, 340px);
         overflow-y: auto;
         overscroll-behavior: contain;
-        color: #14000a;
+        color: #062a2d;
         background: #fff;
         padding: calc(env(safe-area-inset-top, 0px) + 18px) 18px calc(env(safe-area-inset-bottom, 0px) + 20px);
         border-radius: 28px 0 0 28px;
@@ -893,15 +893,15 @@ nav a:focus-visible {
         justify-content: space-between;
         padding-bottom: 18px;
         margin-bottom: 14px;
-        border-bottom: 1px solid #efe3e6
+        border-bottom: 1px solid #dcefef
     }
 
     .drawer .logo {
-        color: #14000a
+        color: #062a2d
     }
 
     .drawer .logo svg {
-        fill: #14000a
+        fill: #062a2d
     }
 
     .dr-x {
@@ -912,13 +912,13 @@ nav a:focus-visible {
         padding: 0;
         border-radius: 50%;
         cursor: pointer;
-        background: #faf6f7;
-        border: 1px solid #efe3e6;
+        background: #f3fafa;
+        border: 1px solid #dcefef;
         transition: transform .35s cubic-bezier(.34, 1.56, .64, 1)
     }
 
     .dr-x svg {
-        stroke: #14000a
+        stroke: #062a2d
     }
 
     .dr-x:active {
@@ -936,7 +936,7 @@ nav a:focus-visible {
         gap: 14px;
         padding: 14px 14px;
         border-radius: 16px;
-        color: #14000a;
+        color: #062a2d;
         text-decoration: none;
         font-size: 17px;
         font-weight: 500;
@@ -953,11 +953,11 @@ nav a:focus-visible {
     }
 
     .dr-nav a:active {
-        background: #f5eef0
+        background: #eaf5f5
     }
 
     .dr-nav a.on {
-        background: #faf6f7;
+        background: #f3fafa;
         font-weight: 600
     }
 
@@ -987,7 +987,7 @@ nav a:focus-visible {
 
     .dr-sec {
         margin: 26px 6px 12px;
-        color: #5b4650;
+        color: #4a6568;
         font-size: 13px;
         font-weight: 600
     }
@@ -999,11 +999,11 @@ nav a:focus-visible {
 
     .drawer .dots button {
         border-color: #fff;
-        box-shadow: 0 0 0 1px rgba(20, 0, 10, .15)
+        box-shadow: 0 0 0 1px rgba(6, 42, 45, .15)
     }
 
     .drawer .dots button.on {
-        box-shadow: 0 0 0 1px rgba(20, 0, 10, .15), 0 0 0 4px rgba(20, 0, 10, .2)
+        box-shadow: 0 0 0 1px rgba(6, 42, 45, .15), 0 0 0 4px rgba(6, 42, 45, .2)
     }
 
     .dr-dots button {
@@ -1022,7 +1022,7 @@ nav a:focus-visible {
         text-align: center;
         padding: 14px 20px;
         font-size: 15px;
-        background-color: #14000a;
+        background-color: #062a2d;
         color: #fff;
         -webkit-backdrop-filter: none;
         backdrop-filter: none;
@@ -1036,8 +1036,8 @@ nav a:focus-visible {
 
     .drawer .pill.ghost {
         background-color: transparent;
-        color: #14000a;
-        border: 1px solid #e6d6da
+        color: #062a2d;
+        border: 1px solid #d2e6e7
     }
 
     .drawer .pill:active,
@@ -1050,8 +1050,8 @@ nav a:focus-visible {
 
     .drawer .pill.ghost:active,
     .drawer .pill.ghost:hover {
-        background-color: #faf6f7;
-        color: #14000a
+        background-color: #f3fafa;
+        color: #062a2d
     }
 
     .card {
@@ -1111,16 +1111,16 @@ nav {
 }
 
 header.lt .logo {
-    color: #14000a
+    color: #062a2d
 }
 
 header.lt .logo svg {
-    fill: #14000a
+    fill: #062a2d
 }
 
 header.lt nav {
-    border-color: rgba(20, 0, 10, .14);
-    box-shadow: inset 1px 1px 0 rgba(255, 255, 255, .9), inset -1px -1px 0 rgba(20, 0, 10, .05), 0 14px 34px -16px rgba(20, 0, 10, .35)
+    border-color: rgba(6, 42, 45, .14);
+    box-shadow: inset 1px 1px 0 rgba(255, 255, 255, .9), inset -1px -1px 0 rgba(6, 42, 45, .05), 0 14px 34px -16px rgba(6, 42, 45, .35)
 }
 
 header.lt nav::after {
@@ -1128,7 +1128,7 @@ header.lt nav::after {
 }
 
 header.lt nav a {
-    color: #14000a
+    color: #062a2d
 }
 
 header.lt nav a.sel {
@@ -1136,23 +1136,23 @@ header.lt nav a.sel {
 }
 
 header.lt .dots button {
-    border-color: #14000a;
+    border-color: #062a2d;
     box-shadow: inset 0 2px 3px rgba(255, 255, 255, .55), inset 0 -3px 5px rgba(0, 0, 0, .25)
 }
 
 header.lt .dots button.on {
-    box-shadow: 0 0 0 3px rgba(20, 0, 10, .2), inset 0 2px 3px rgba(255, 255, 255, .55), inset 0 -3px 5px rgba(0, 0, 0, .25)
+    box-shadow: 0 0 0 3px rgba(6, 42, 45, .2), inset 0 2px 3px rgba(255, 255, 255, .55), inset 0 -3px 5px rgba(0, 0, 0, .25)
 }
 
 header.lt .pill {
-    background-color: #14000a;
+    background-color: #062a2d;
     color: #fff
 }
 
 header.lt .pill.ghost {
     background-color: transparent;
-    color: #14000a;
-    border-color: rgba(20, 0, 10, .28)
+    color: #062a2d;
+    border-color: rgba(6, 42, 45, .28)
 }
 
 header.lt .pill:active,
@@ -1223,8 +1223,8 @@ header .mini:hover, header .mini:active, header .mini:focus-visible {
     transform: none;
     opacity: 1
 }
-header.lt .mini { color: #14000a }
-header.lt .mini:hover { background: rgba(20,0,10,.07) }
+header.lt .mini { color: #062a2d }
+header.lt .mini:hover { background: rgba(6, 42, 45,.07) }
 header { display: none !important }
 
 /* ===== Shared page background (home + login) ===== */
@@ -1233,8 +1233,8 @@ header { display: none !important }
     inset: 0;
     z-index: -2;
     background:
-        radial-gradient(60% 50% at 78% 12%, rgba(255, 42, 61, .28), transparent 70%),
-        radial-gradient(50% 45% at 12% 88%, rgba(255, 42, 61, .16), transparent 70%),
+        radial-gradient(60% 50% at 78% 12%, rgba(133, 206, 209, .28), transparent 70%),
+        radial-gradient(50% 45% at 12% 88%, rgba(133, 206, 209, .16), transparent 70%),
         var(--bg)
 }
 
@@ -1250,8 +1250,8 @@ header { display: none !important }
 /* ===== Menu buttons: outlined rounded square, two lines -> arrow on hover ===== */
 .mbtn, .dr-x { position: relative; padding: 0; display: grid; place-items: center; cursor: pointer; -webkit-tap-highlight-color: transparent; box-shadow: none; transition: background .35s ease, border-color .35s ease, color .35s ease, transform .45s cubic-bezier(.34, 1.56, .64, 1) }
 .mbtn { position: fixed; top: calc(env(safe-area-inset-top, 0px) + 10px); width: 52px; height: 52px; border-radius: 16px; color: #fff; background: rgba(255, 255, 255, .06); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); border: 1.5px solid rgba(255, 255, 255, .92) }
-#hdr.lt .mbtn { color: #14000a; background: rgba(20, 0, 10, .04); border-color: rgba(20, 0, 10, .85) }
-.dr-x { width: 44px; height: 44px; border-radius: 14px; color: #14000a; background: transparent; border: 1.5px solid #14000a }
+#hdr.lt .mbtn { color: #062a2d; background: rgba(6, 42, 45, .04); border-color: rgba(6, 42, 45, .85) }
+.dr-x { width: 44px; height: 44px; border-radius: 14px; color: #062a2d; background: transparent; border: 1.5px solid #062a2d }
 .mbtn:active, .dr-x:active { transform: scale(.92) }
 .mbtn .ic, .dr-x .ic { position: relative; display: block; width: 24px; height: 24px }
 .mbtn .ic i, .dr-x .ic i { position: absolute; left: 50%; top: 50%; height: 2px; border-radius: 2px; background: currentColor; transform: translate(-50%, -50%) translate(var(--x, 0px), var(--y, 0px)) rotate(var(--r, 0deg)); transition: transform .55s cubic-bezier(.2, .9, .25, 1), width .55s cubic-bezier(.2, .9, .25, 1), opacity .35s ease }
@@ -1271,8 +1271,8 @@ header { display: none !important }
 .dr-x:focus-visible .b3, .dr-x.is-on .b3 { opacity: 1; transform: translate(-50%, -50%) scaleX(1) }
 @media (hover:hover) {
     .mbtn:hover { background: rgba(255, 255, 255, .16) }
-    #hdr.lt .mbtn:hover { background: rgba(20, 0, 10, .09) }
-    .dr-x:hover { background: rgba(20, 0, 10, .06) }
+    #hdr.lt .mbtn:hover { background: rgba(6, 42, 45, .09) }
+    .dr-x:hover { background: rgba(6, 42, 45, .06) }
     .mbtn:hover .b1 { width: 11px; --x: -7.1px; --y: -3.9px; --r: -45deg }
     .mbtn:hover .b2 { width: 11px; --x: -7.1px; --y: 3.9px; --r: 45deg }
     .mbtn:hover .b3 { opacity: 1; transform: translate(-50%, -50%) scaleX(1) }
