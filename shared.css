@@ -1282,3 +1282,13 @@ header { display: none !important }
 }
 @media (min-width: 821px) { .mbtn { right: clamp(16px, 3vw, 40px) } }
 @media (prefers-reduced-motion: reduce) { .mbtn .ic i, .dr-x .ic i { transition: none } }
+
+/* ===== Scrollbar: same look as the site (dark track, accent thumb) ===== */
+html::-webkit-scrollbar, *::-webkit-scrollbar { width: 12px; height: 12px }
+html::-webkit-scrollbar-track, *::-webkit-scrollbar-track { background: #031c1f; border-left: 1px solid rgba(133, 206, 209, .12) }
+html::-webkit-scrollbar-thumb, *::-webkit-scrollbar-thumb { background: var(--accent, #85CED1); border-radius: 12px; border: 3px solid #031c1f; min-height: 44px }
+html::-webkit-scrollbar-thumb:hover, *::-webkit-scrollbar-thumb:hover { background: color-mix(in srgb, var(--accent, #85CED1) 80%, #fff) }
+html::-webkit-scrollbar-corner, *::-webkit-scrollbar-corner { background: #031c1f }
+@supports not selector(::-webkit-scrollbar) {
+    html { scrollbar-width: thin; scrollbar-color: #85CED1 #031c1f }
+}
